@@ -59,6 +59,15 @@ const Pro = ({ children }) => {
         console.log(ntask);
         return { ...state, tasks: ntask };
       }
+      case "removeCompletely":{
+        const ntask=state.tasks.filter((items)=>
+          items.id!==action.payload
+        )
+        return {
+          ...state,
+          tasks:ntask
+        }
+      }
 
       default:
         return state;

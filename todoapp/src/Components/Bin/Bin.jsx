@@ -7,8 +7,8 @@ export const Bin = () => {
   const setArchieve = (id) => {
     dispatch({ type: "setArchive", payload: id });
   };
-  const setBin = (id) => {
-    dispatch({ type: "setBin", payload: id });
+  const removeCompletely = (id) => {
+    dispatch({ type: "removeCompletely", payload: id });
   };
   return (
     <div className="mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -37,7 +37,7 @@ export const Bin = () => {
                       archive
                     </span>
                   </button>
-                  <button onClick={() => setBin(id)}>
+                  <button onClick={() => removeCompletely(id)}>
                     <span className="material-symbols-outlined cursor-pointer hover:text-red-600">
                       delete
                     </span>
